@@ -1,4 +1,4 @@
-# Welcome to the etav_project wiki!
+# Welcome to the Extract Transform Analyze and Visualize wiki!
 
 ### This project is coded in a Jupyter Notebook in which each kernal can be ran individually after the first 2 kernals are ran in sequential order. The first kernal imports the necessary technologies for the project while the second kernal reads the data used for the project. The photographs below exemplify the results of each kernals.
 
